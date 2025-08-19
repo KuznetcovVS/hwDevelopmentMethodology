@@ -13,4 +13,9 @@ public class PhoneBook {
         }
         return contacts.size();
     }
+
+    // Пустой метод-заглушка
+    public String findByNumber(String number) {
+        return null; // Заглушка
+    }
 }
