@@ -14,8 +14,12 @@ public class PhoneBook {
         return contacts.size();
     }
 
-    // Пустой метод-заглушка
     public String findByNumber(String number) {
-        return null; // Заглушка
+        for (Map.Entry<String, String> entry : contacts.entrySet()) {
+            if (entry.getValue().equals(number)) {
+                return entry.getKey(); // Возвращаем имя по номеру
+            }
+        }
+        return null; // Если номер не найден
     }
 }
